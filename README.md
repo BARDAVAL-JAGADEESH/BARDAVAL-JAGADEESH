@@ -20,15 +20,18 @@
 ---
 
 ## 👨‍💻 About Me
-
-- 💼 Currently working as **Android Developer** at **Acadhub Edu Tech Pvt. Ltd. (Onesaz)**
-- 📱 Building clean, performant mobile apps for the education sector
-- 🌱 Currently exploring **Jetpack Compose** and **Kotlin Multiplatform**
-- 💬 Ask me about **Android, Kotlin, Java, Data Structures & Algorithms**
-- 🏆 Active competitive programmer on LeetCode, CodeChef & HackerRank
+- 💼 Android Developer at **Acadhub Edu Tech Pvt. Ltd. (ONESAZ)**.
+- 🚀 Independently developed and delivered **Acadhub MDM**, a production Android Mobile Device Management platform.
+- 📈 Currently working on scaling and optimizing Acadhub MDM for large-scale device management.
+- 📱 Passionate about building scalable, reliable, and high-performance applications.
+- ⚙️ Working with **Kotlin, Java, Jetpack Compose, Android SDK, and Spring Boot**.
+- 🏗️ Interested in Clean Architecture, System Design, Backend Development, and Distributed Systems.
+- 🌱 Exploring **Kotlin Multiplatform (KMP)** and emerging technologies.
+- 💡 Enjoy building personal projects, experimenting with new ideas, and exploring new technologies.
+- 💻 Interested in freelancing and collaborating on exciting projects.
+- 💬 Ask me about **Android Development, Kotlin, Java, Spring Boot.
 - 📫 Reach me at **jagadeeshbardaval78@gmail.com**
-- Portfolio: https://bardaval-jagadeesh.github.io/Bardaval-portfolio/
-  
+- 🌐 Portfolio: [bardaval-jagadeesh.github.io/Bardaval-portfolio](https://bardaval-jagadeesh.github.io/Bardaval-portfolio/)
 ---
 
 ## 🛠️ Tech Stack
