@@ -76,15 +76,34 @@
 <table width="100%">
   <tr>
     <td>
-      <h3>📱 Mobile Device Management (MDM)</h3>
-      <b>Company:</b> Acadhub Edu Tech Pvt. Ltd. (Onesaz)<br/>
-      <b>Role:</b> Android Developer<br/><br/>
-Building an enterprise-grade Android MDM/UEM platform at ONESAZ for managing, securing, monitoring, and controlling Android devices at scale. Developing Android Enterprise capabilities using Kotlin, Device Policy Controller (DPC), DevicePolicyManager, Device Owner, Kiosk/Lock Task Mode, and managed device policies.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Android-3ddc84?style=flat-square&logo=android&logoColor=black" />
+      <h3>📱 Acadhub MDM – Mobile Device Management Platform</h3>
+      <b>Company:</b> Acadhub Edu Tech Pvt. Ltd. (ONESAZ)<br/>
+      <b>Role:</b> Android Developer<br/>
+      <b>Status:</b> Live in Production<br/><br/>
+
+Independently designed, developed, and delivered <b>Acadhub MDM</b>, an enterprise-grade Android Mobile Device Management platform built for educational institutions.
+
+  The platform enables centralized management, monitoring, security, and remote control of Android devices at scale, with 2,030+ devices enrolled.
+      <b>Key Contributions:</b>
+      <ul>
+        <li>Independently developed and delivered the MDM platform from development to production deployment.</li>
+        <li>Implemented Android Device Owner, Device Policy Controller (DPC), DevicePolicyManager, and Kiosk / Lock Task Mode capabilities.</li>
+        <li>Developed device enrollment, policy management, application distribution, device monitoring, and remote command execution workflows.</li>
+        <li>Integrated Android applications with backend services and REST APIs.</li>
+        <li>Currently improving backend performance, system architecture, and scalability to support a growing fleet of managed devices.</li>
+      </ul>
+
+  <b>Technologies:</b><br/><br/>
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+      <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+      <img src="https://img.shields.io/badge/Firebase%20FCM-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
       <img src="https://img.shields.io/badge/MDM-1f6feb?style=flat-square" />
-      <img src="https://img.shields.io/badge/Status-Active-2ec866?style=flat-square" />
     </td>
   </tr>
 </table>
