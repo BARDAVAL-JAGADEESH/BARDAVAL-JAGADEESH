@@ -109,7 +109,7 @@
 
 Independently designed, developed, and delivered <b>Acadhub MDM</b>, an enterprise-grade Android Mobile Device Management platform built for educational institutions.
 
-  The platform enables centralized management, monitoring, security, and remote control of Android devices at scale, with 2,030+ devices enrolled.
+  The platform enables centralized management, monitoring, security, and remote control of Android devices at scale, with 2,070+ devices enrolled.
       <b>Key Contributions:</b>
       <ul>
         <li>Independently developed and delivered the MDM platform from development to production deployment.</li>
